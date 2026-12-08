@@ -19,6 +19,11 @@ nav a{font-family:Montserrat,system-ui,sans-serif;color:var(--muted)}nav a.activ
 @media(max-width:900px){.event-layout--slides{grid-template-columns:1fr;padding:0 24px;gap:28px}.event-layout--slides .article{margin:0 auto;max-width:660px}.slide-viewer{position:relative;top:auto;width:100%;height:78vh;min-height:520px}}
 @media(max-width:420px){.header{padding:0 14px}nav{gap:9px}.header nav a{font-size:9px}.brand{gap:5px}.brand-name{font-size:8px}.hero h1{font-size:39px}.hero{padding-left:20px;padding-right:20px}.hero-mark{min-height:235px}}
 .feature-list .feature-event+.feature-event{border-top:0}
+.feature-event{grid-template-columns:108px 96px 1fr 50px}
+.feature-poster{width:96px;aspect-ratio:7/8;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--color-grey-50)}
+.feature-poster img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:750px){.feature-event{grid-template-columns:72px 68px 1fr 36px;gap:12px}.feature-poster{width:68px}}
+@media(max-width:420px){.feature-event{grid-template-columns:64px 1fr}.feature-poster{grid-column:1/3;width:100%;max-width:220px}}
 .session-card{padding:0;overflow:hidden}
 .card-poster{aspect-ratio:7/8;background:var(--color-grey-50);border-bottom:1px solid var(--line);overflow:hidden}
 .card-poster img{display:block;width:100%;height:100%;object-fit:cover}
