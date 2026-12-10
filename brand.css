@@ -22,8 +22,12 @@ nav a{font-family:Montserrat,system-ui,sans-serif;color:var(--muted)}nav a.activ
 .feature-event{grid-template-columns:108px 96px 1fr 50px}
 .feature-poster{width:96px;aspect-ratio:7/8;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--color-grey-50)}
 .feature-poster img{display:block;width:100%;height:100%;object-fit:cover}
-@media(max-width:750px){.feature-event{grid-template-columns:72px 68px 1fr 36px;gap:12px}.feature-poster{width:68px}}
-@media(max-width:420px){.feature-event{grid-template-columns:64px 1fr}.feature-poster{grid-column:1/3;width:100%;max-width:220px}}
+.feature-time:before{content:" · "}
+@media(max-width:750px){.feature-event{grid-template-columns:104px minmax(0,1fr);grid-template-areas:"date date" "poster info";gap:14px 16px;align-items:start;padding:22px 0}.feature-event:hover{padding-left:0;padding-right:0}.feature-date{grid-area:date}.feature-poster{grid-area:poster;width:104px}.feature-info{grid-area:info;min-width:0}.feature-event:not(:has(.feature-poster)) .feature-info{grid-column:1/-1}.feature-event .round-arrow{display:none}.feature-info .eyebrow{font-size:10px;line-height:1.5;margin:0 0 8px}.feature-info .eyebrow span{display:block}.feature-time:before{content:none}.feature-info h3{margin:0 0 6px;line-height:1.25}.feature-info p{margin:0;line-height:1.5}}
+@media(max-width:750px){.header nav a{font-size:12px;padding:12px 0}.hero-mark{min-height:0}.hero-mark img{width:min(46vw,180px)}.card-meta{font-size:10px}.text-link{display:inline-block;padding:8px 0}.section-head{flex-wrap:wrap;gap:4px 16px}.section-head .text-link{white-space:nowrap}}
+@media(min-width:520px) and (max-width:750px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.hero{padding-bottom:30px}.hero-mark{display:none}}
+@media(max-width:420px){.brand-name{display:none}nav{gap:14px}.header nav a{font-size:12px}}
 .session-card{padding:0;overflow:hidden}
 .card-poster{aspect-ratio:7/8;background:var(--color-grey-50);border-bottom:1px solid var(--line);overflow:hidden}
 .card-poster img{display:block;width:100%;height:100%;object-fit:cover}
