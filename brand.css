@@ -89,3 +89,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 @media(min-width:1000px){.crumb:has(+.event-layout:not(.event-layout--slides) .event-posters){max-width:1052px}.event-layout:not(.event-layout--slides) .article:has(.event-posters){position:relative;max-width:1052px;min-height:470px}.event-layout:not(.event-layout--slides) .article:has(.poster-item+.poster-item){min-height:920px}.event-layout:not(.event-layout--slides) .article:has(.event-posters)>*{max-width:600px}.event-layout:not(.event-layout--slides) .article>.event-posters{position:absolute;top:0;right:0;grid-template-columns:1fr;width:380px;margin:0}}
 @media(max-width:999px){.event-layout:not(.event-layout--slides) .event-posters{display:flex;gap:14px;margin:0 -25px 8px;padding:0 25px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 25px;overscroll-behavior-x:contain;scrollbar-width:none}.event-layout:not(.event-layout--slides) .event-posters::-webkit-scrollbar{display:none}.event-layout:not(.event-layout--slides) .event-posters .poster-item{flex:0 0 78%;max-width:340px;scroll-snap-align:start}.event-layout:not(.event-layout--slides) .event-posters .poster-item:only-child{flex-basis:100%}}
 .event-layout:not(.event-layout--slides){margin-left:auto;margin-right:auto}
+.soon{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.soon h3{margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.soon p{margin:6px 0 16px;font-size:14px;line-height:1.6;color:var(--muted)}
+.soon p a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.soon ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.soon li{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px dashed var(--line);border-radius:10px}
+.soon small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.soon b{font-size:17px;line-height:1.3;font-weight:600;overflow-wrap:anywhere}
+.soon span{font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:750px){.soon ul{grid-template-columns:1fr}}
